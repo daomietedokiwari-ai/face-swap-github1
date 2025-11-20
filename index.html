@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Face Swap Demo</title>
+<style>
+  body { text-align: center; background: #222; color: #fff; font-family: Arial; }
+  video, canvas { transform: scaleX(-1); }
+  canvas { position: absolute; top: 0; left: 0; }
+</style>
+</head>
+<body>
+<h1>Face Swap Demo</h1>
+<button id="startCam">Start Camera</button>
+<video id="webcam" autoplay playsinline width="640" height="480"></video>
+<canvas id="output" width="640" height="480"></canvas>
+<br>
+<input type="file" id="targetFace" accept="image/*">
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh/face_mesh.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
